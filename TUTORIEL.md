@@ -44,15 +44,17 @@ Pour cette étape, nous allons utiliser une découpeuse laser. Prenez votre plaq
 
 ---
 
-Ensuite, nous allons voir comment configurer l'ordinateur. 
+Ensuite, nous allons voir comment configurer l'ordinateur.  
 
-Pour commencer il vous faut 3 logiciels sur l'ordinateur : 
+Logiciels requis  
 
-- Arduino IDE
-- VSCODE de Microsoft
-- Python 3 au minimum https://www.python.org
+Pour commencer, vous devez installer trois logiciels sur votre ordinateur :  
 
-⚠ ATTENTION ! lorsque vous télécharger Python pensez bien à l'ajouter au PATH.
+- **Arduino IDE**  
+- **VS Code** de Microsoft  
+- **Python 3** (version minimale requise) – Téléchargeable sur : [https://www.python.org/](https://www.python.org)  
+
+⚠ **ATTENTION !** Lors de l’installation de Python, assurez-vous de bien l’ajouter au **PATH**.
 
 
 
