@@ -19,4 +19,9 @@ En premier nous allons voir ce dont vous allez avoir besoin pour créé une râp
 
 ETAPE 1 : Préparer et souder tous les éléments.
 
+![IA QUOI LA DEDANS _ (1)](https://github.com/user-attachments/assets/7c32ebfa-e38b-405d-8e81-0e50e494735d)
+
+ATTENTION ! ne souder pas encore le bouton et les potentiomètre car les cables doivent passer dans les trous de la rape
+
+ETAPES 2 : 
 
