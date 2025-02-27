@@ -16,3 +16,7 @@ En premier nous allons voir ce dont vous allez avoir besoin pour créé une râp
 - 12 boulon et écrou m3x30
 - 1 plaque de plexiglas 4mm blanc de 50x80cm
 - 1 bombe de peinture acrylic mat noir
+
+ETAPE 1 : Préparer et souder tous les éléments.
+
+
