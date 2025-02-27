@@ -56,5 +56,7 @@ Pour commencer, vous devez installer trois logiciels sur votre ordinateur :
 
 ⚠ **ATTENTION !** Lors de l’installation de Python, assurez-vous de bien l’ajouter au **PATH**.
 
+Aprés cela : 
+
 
 
