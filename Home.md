@@ -16,6 +16,7 @@ En premier nous allons voir ce dont vous allez avoir besoin pour créé une râp
 - 12 boulon et écrou m3x30
 - 1 plaque de plexiglas 4mm blanc de 50x80cm
 - 1 bombe de peinture acrylic mat noir
+- 1 Tube acier de 5mm de diamètre intérieur
 
 ETAPE 1 : Préparer et souder tous les éléments.
 
@@ -23,5 +24,14 @@ ETAPE 1 : Préparer et souder tous les éléments.
 
 ATTENTION ! ne souder pas encore le bouton et les potentiomètre car les cables doivent passer dans les trous de la rape
 
-ETAPES 2 : 
+ETAPES 2 : Découpe laser du carénage
+
+Pour l'étape nous allons passer sur une découpeuse laser. Prenez votre morceaux de PMMA 4mm et lancé la découpe du fichier "lefichier.SVG".
+
+ETAPES 3 : assemblage
+
+Découper votre tube acier de 5mm en tronçon de 20mm. et fixer les plaques sur la râpe. (pensez avant cela à percer tous les trous sur la rape)
+Utiliser les boulon et écrou de M3x30 pour fixer le carenage.
+
+ETAPES 4 : 
 
