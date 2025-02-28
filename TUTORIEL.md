@@ -54,9 +54,26 @@ Pour commencer, vous devez installer trois logiciels sur votre ordinateur :
 - **VS Code** de Microsoft  
 - **Python 3** (version minimale requise) – Téléchargeable sur : [https://www.python.org/](https://www.python.org)  
 
-⚠ **ATTENTION !** Lors de l’installation de Python, assurez-vous de bien l’ajouter au **PATH**.
+⚠ **ATTENTION !** Lors de l’installation de Python, assurez vous de bien l’ajouter au **PATH**.
 
-Aprés cela : 
+---
+
+Après cela : ajouter le dossier TM-SCREEN au bureau de l'ordinateur. 
+
+Vous allez maintenant devoir ouvrir VSCODE. une fois que cela est fait. Vous allez cliquer sur Fichier>Open Folder>TM-SCREEN.
+Cela vous mettra le dossier complet dans l'onglet de gauche. Ensuite ouvrais le fichier python. VSCODE v'a normalement vous demandez de mettre l'extension python sur votre ordinateur.
+
+![302d3364e0134f43e909c34b77ef948b](https://github.com/user-attachments/assets/9e61ce41-9673-4819-84cf-5b299cdddb17)
+
+---
+
+ETAPES 4 : Création de la variable d'environnement python
+
+Ensuite vous devez relier la variable d'environement disponible dans le fichier .env avec le fichier requirements.txt
+
+---
+
+ETAPES 5 : Vous pouvez rapper des mots !
 
 
 
