@@ -58,22 +58,30 @@ Pour commencer, vous devez installer trois logiciels sur votre ordinateur :
 
 ---
 
-Après cela : ajouter le dossier TM-SCREEN au bureau de l'ordinateur. 
+Après cela, ajoutez le dossier **TM-SCREEN** sur le bureau de votre ordinateur.  
 
-Vous allez maintenant devoir ouvrir VSCODE. une fois que cela est fait. Vous allez cliquer sur Fichier>Open Folder>TM-SCREEN.
-Cela vous mettra le dossier complet dans l'onglet de gauche. Ensuite ouvrais le fichier python. VSCODE v'a normalement vous demandez de mettre l'extension python sur votre ordinateur.
+### **Ouverture du projet dans VS Code**  
+
+1. Ouvrez **VS Code**.  
+2. Cliquez sur **Fichier > Ouvrir un dossier** (**File > Open Folder**).  
+3. Sélectionnez le dossier **TM-SCREEN**.  
+
+Cela chargera l’ensemble du dossier dans l’onglet de gauche.  
+
+4. Ouvrez le fichier **Python** contenu dans le dossier.  
+5. VS Code devrait normalement vous demander d’installer l’extension **Python** sur votre ordinateur. Installez-la si ce n’est pas déjà fait.  
 
 ![302d3364e0134f43e909c34b77ef948b](https://github.com/user-attachments/assets/9e61ce41-9673-4819-84cf-5b299cdddb17)
 
 ---
 
-ETAPES 4 : Création de la variable d'environnement python
+## **ÉTAPE 4 : Création de la variable d'environnement Python**  
 
-Ensuite vous devez relier la variable d'environement disponible dans le fichier .env avec le fichier requirements.txt
+Ensuite, vous devez associer la variable d’environnement disponible dans le fichier **.env** avec le fichier **requirements.txt**.  
 
 ---
 
-ETAPES 5 : Vous pouvez rapper des mots !
+## **ÉTAPE 5 : Vous pouvez râper des mots** 🧀💻 
 
 
 
